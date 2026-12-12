@@ -1,25 +1,25 @@
 class Oxispec < Formula
   desc "OxiSpec command line: linked specs, ADRs and checks for humans and agents"
   homepage "https://github.com/alexrgb/oxispec"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/alexrgb/oxispec/releases/download/v0.1.0/oxispec-aarch64-apple-darwin.tar.xz"
-      sha256 "2a81a91bf2fefe2fe63211c918118760429adf91ce70505e485f0360b7087c44"
+      url "https://github.com/alexrgb/oxispec/releases/download/v0.2.0/oxispec-aarch64-apple-darwin.tar.xz"
+      sha256 "b32747ea2b1b2839043b867f05ec2daee53eea3e896f7736d20e10f4e6dab07c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/alexrgb/oxispec/releases/download/v0.1.0/oxispec-x86_64-apple-darwin.tar.xz"
-      sha256 "ad8ae035d94f4da34022fc87c350edaec556959510fc4a8a0a435e6e551d1274"
+      url "https://github.com/alexrgb/oxispec/releases/download/v0.2.0/oxispec-x86_64-apple-darwin.tar.xz"
+      sha256 "3f43c8544750d339cd6036d1a040f32b3905524c2082868a4bdba143597693db"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/alexrgb/oxispec/releases/download/v0.1.0/oxispec-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4933c89f6c9df7387ffe28e17d556033911c38fafe770332e48151e9c0a58228"
+      url "https://github.com/alexrgb/oxispec/releases/download/v0.2.0/oxispec-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ab675c0104ebd4da15d55aef2eacf191b96fcc7edb7deeb7dcff6ff079692359"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/alexrgb/oxispec/releases/download/v0.1.0/oxispec-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b687fd803fa3c135a2a8f8eccc31b77b3a4939143a7572ec8481d4d9c46a6b19"
+      url "https://github.com/alexrgb/oxispec/releases/download/v0.2.0/oxispec-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "90b0fae9378109f4ed01df630254d31f1d0da37e4ef909dc00b99865d1310302"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
