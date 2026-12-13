@@ -1,25 +1,25 @@
 class OxispecEmbed < Formula
   desc "Makes the vectors for OxiSpec search: reads JSON lines of texts, asks a model, writes JSON lines of vectors"
   homepage "https://github.com/alexrgb/oxispec"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/alexrgb/oxispec/releases/download/v0.2.0/oxispec-embed-aarch64-apple-darwin.tar.xz"
-      sha256 "577b5b1aa4ea2ee391ef4877347468007c686523c3914c17f8faf373b316b2e8"
+      url "https://github.com/alexrgb/oxispec/releases/download/v0.3.0/oxispec-embed-aarch64-apple-darwin.tar.xz"
+      sha256 "07d8714ae0c84f6740f61d51484b47e32cf76a01336dbba30a805d20773c7a76"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/alexrgb/oxispec/releases/download/v0.2.0/oxispec-embed-x86_64-apple-darwin.tar.xz"
-      sha256 "d069d17485243d4193e894c1af1ad23b7d411648e0e2213c159bdc06149a9b63"
+      url "https://github.com/alexrgb/oxispec/releases/download/v0.3.0/oxispec-embed-x86_64-apple-darwin.tar.xz"
+      sha256 "d644ac68c413f8f0b253440b76af980a1fa9e48c86cc0881a7bbdb446d0dd583"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/alexrgb/oxispec/releases/download/v0.2.0/oxispec-embed-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1c18ffa082997debdb32e67919f5f8a9a70089a24cae1daaa0676cd0280ddf60"
+      url "https://github.com/alexrgb/oxispec/releases/download/v0.3.0/oxispec-embed-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "cfaeb5da809c37002a59c0a7c9cdbcf720349dbdfc58d7de8c96fcec17a14db8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/alexrgb/oxispec/releases/download/v0.2.0/oxispec-embed-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "647ebdd80240c5db04b409f4440d7db6f8bfec1e5c95e0dbfd07f3786b852769"
+      url "https://github.com/alexrgb/oxispec/releases/download/v0.3.0/oxispec-embed-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a5dcba398abe4e6f1f74715694962bab3d3a10d968a8d3a93effd3e4aee07c04"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
